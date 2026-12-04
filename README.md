@@ -1,42 +1,61 @@
-# 👋 Hi, I'm Collan Sang
+# Hi, I'm Collan Sang
 
-🌅 **Morning coder | Experimental learner | Creative thinker**
+### Creative Designer | Aspiring Data Analyst | Technology Enthusiast
 
-Welcome to my GitHub!  
-I'm on a journey to master **Python** and **AI**, combining logic and creativity to build meaningful projects — especially in the **medical** field.
+Welcome to my GitHub!
 
----
+I'm a creative professional with a background in graphic design and a growing focus on **data analysis, programming, and technology**.
 
-### 🧰 Tech Stack
-💻 Python | Git & GitHub | VS Code  
-🎨 Photoshop | Design Thinking  
-📊 Pandas | NumPy | Matplotlib *(learning in progress)*
+I enjoy combining visual creativity with analytical thinking to solve problems, communicate ideas, and build practical solutions. I'm particularly interested in exploring how data and technology can create meaningful impact, including in healthcare.
 
 ---
+
+###  Skills & Tools
+
+** Graphic Design**
+- Canva
+- Adobe Photoshop
+- Adobe Illustrator
+- CorelDRAW
+
+** Data Analysis**
+- Microsoft Excel
+- Data Cleaning & Organisation
+- Pivot Tables & Data Visualisation
+- SQL
+
+** Programming & Development**
+- Python — learning and building projects
+- Git & GitHub
+- Visual Studio Code
 
 ### 🚀 Current Focus
-- Building my Python fundamentals through small, real-world projects  
-- Exploring how AI can support health and wellness  
-- Learning to use GitHub effectively to document and share my progress
+
+- Strengthening my Python programming fundamentals.
+- Building practical data analysis projects using Excel and SQL.
+- Exploring data visualisation and tools for communicating insights.
+- Developing projects that connect technology, creativity, and real-world problems.
+- Improving my workflow with Git and GitHub.
+
+###  What I Believe
+
+> Creativity helps us see possibilities. Data helps us understand them. Technology helps us turn them into solutions.
+
+
+###  GitHub Activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=collansang&show_icons=true&theme=default)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=collansang&layout=compact&theme=default)
 
 ---
 
-### 💡 Fun Fact
-> I believe the struggle to learn is the price we pay for meaningful success.
+### Let's Connect
+
+- **Email:** majorcollan@gmail.com
+- **Portfolio:** https://collansang.github.io/portfolio/
+- **GitHub:** https://github.com/collansang
 
 ---
 
-### 📊 GitHub Stats
-
-![Collan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=collansang&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=collansang&layout=compact&theme=radical)
-
----
-
-### 📫 Connect with Me
-📧 [Email me](collankimtaisang@gmail.com)  
-🌐 [GitHub Profile](https://github.com/collansang)
-
----
-
-⭐ *“Every small script brings me one step closer to building something impactful.”*
+ *Learning continuously. Building practically. Creating with purpose.*
