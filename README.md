@@ -1,10 +1,10 @@
 # Hi, I'm Collan Sang
 
-### Creative Designer | Aspiring Data Analyst | Technology Enthusiast
+### Creative Designer | Data Analyst | Technology Enthusiast
 
 Welcome to my GitHub!
 
-I'm a creative professional with a background in graphic design and a growing focus on **data analysis, programming, and technology**.
+I'm a creative professional with a background in **graphic design, data analysis, programming, and technology**.
 
 I enjoy combining visual creativity with analytical thinking to solve problems, communicate ideas, and build practical solutions. I'm particularly interested in exploring how data and technology can create meaningful impact, including in healthcare.
 
